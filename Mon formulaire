@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulaire de mandat d'ordre permanent</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f5f5;
+    }
+    header, section {
+      background-color: #155c4b;
+      color: white;
+      padding: 10px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+    form {
+      background-color: white;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 600px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 10px;
+    }
+    input, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    .signature {
+      border: 1px dashed #ccc;
+      height: 80px;
+      margin-top: 10px;
+    }
+    button {
+      margin-top: 20px;
+      background-color: #155c4b;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0e3e32;
+    }
+  </style>
+</head>
+<body>
+  <header>Formulaire de mandat d'ordre permanent</header>
+
+  <form>
+    <!-- Détails du bénéficiaire -->
+    <label>Nom de la banque (Bénéficiaire du paiement)</label>
+    <input type="text" name="banque_beneficiaire" />
+
+    <label>Adresse bancaire (Bénéficiaire du paiement)</label>
+    <input type="text" name="adresse" placeholder="N° et rue" />
+    <input type="text" name="adresse2" placeholder="Ligne d'adresse additionnelle" />
+    <input type="text" name="ville" placeholder="Ville" />
+    <input type="text" name="region" placeholder="État/Région" />
+    <input type="text" name="code_postal" placeholder="Code postal" />
+
+    <section>Détails du compte</section>
+    <label>Nom de banque</label>
+    <input type="text" name="banque" />
+
+    <label>Nom de la succursale et emplacement</label>
+    <input type="text" name="succursale" />
+
+    <label>Numéro de compte</label>
+    <input type="text" name="numero_compte" />
+
+    <label>Nom du compte</label>
+    <input type="text" name="nom_compte" />
+
+    <label>Numéro de code de tri</label>
+    <input type="text" name="code_tri" />
+
+    <section>Détails de paiement</section>
+    <label>Montant ($)</label>
+    <input type="number" name="montant" />
+
+    <label>Montant en mots</label>
+    <input type="text" name="montant_mots" />
+
+    <label>Fréquence</label>
+    <select name="frequence">
+      <option value="mensuel">Mensuel</option>
+      <option value="trimestriel">Trimestriel</option>
+      <option value="annuel">Annuel</option>
+    </select>
+
+    <label>Date de début</label>
+    <input type="date" name="date_debut" />
+
+    <label>Date de fin</label>
+    <input type="date" name="date_fin" />
+
+    <label>
+      <input type="checkbox" name="confirmation" />
+      Je confirme que toutes les informations de ce formulaire sont véridiques et exactes.
+    </label>
+
+    <label>Date de signature</label>
+    <input type="date" name="date_signature" />
+
+    <label>Signature</label>
+    <div class="signature"></div>
+
+    <button type="submit">Soumettre</button>
+  </form>
+</body>
+</html>
